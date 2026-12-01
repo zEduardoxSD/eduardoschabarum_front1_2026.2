@@ -7,21 +7,29 @@
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <header class="header">
-        <img src="./imagens/autoparts.jpeg" alt="logo" class="logo">
-        <a href="index.html" class = "home">Home</a>
-        <nav class="menu">
-            <a href="cadastro.html">Cadastro</a>
-            <a href="login.html">Login</a>
-            <a href="perfil.html">Perfil</a>
-            <a href="relatorios.html">Relatórios</a>
-        </nav>
-    </header>
+<header class="header">
+    <img src="./imagens/autoparts.jpeg" alt="Logo AutoParts" class="logo">
+    <a href="index.html" class="home">Home</a>
+    <button class="hamburger" id="hamburger"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="menu">
+        ☰
+    </button>
+    <nav class="menu" id="menu">
+        <a href="cadastro.html">Cadastro</a>
+        <a href="login.html">Login</a>
+        <a href="perfil.html">Perfil</a>
+        <a href="relatorios.html">Relatórios</a>
+    </nav>
+</header>
     <main>
+    <div class="mensagem-home">
     <h1>Bem-vindo à Lojinha Virtual!</h1>
     <h2>Encontre as melhores peças automotivas para o seu veículo.</h2>
     <h3>Explore nossos produtos e aproveite as ofertas!</h3>
-    <div class="produtos"></div>
+    </div>
+    <div class="produtos">
     <div class="produto">
         <h3>Cabos de vela</h3>
         <img src="./imagens/cabos_de_vela.png" alt="Cabos de vela" class="pecas">
@@ -72,7 +80,8 @@
         <h3>oleo de motor</h3>
         <img src="./imagens/oleo.jpg" alt="oleo de motor" class="pecas">
         <a href="loja.html" class="btn">Comprar</a>
-    </div> <br><br>
+    </div> 
+    </div><br><br>
 <div>   
         <h3 class="produto">Sobre nós</h3> <br>
     <div>
@@ -90,7 +99,10 @@ Nosso compromisso é continuar crescendo e aprimorando nossos serviços, acompan
 <div class="contato">
     <h1 class="produto">Entre em contato conosco</h1>
     <p>
-        <strong>Telefone:</strong> (48) 99765-4302
+        <strong>Telefone:</strong><a href="https://wa.me/5511999999999?text=Ola,%20vim%20pelo%20site,%20pode%20me%20ajudar?"
+   target="_blank">
+    (48)99765-4302
+</a>
     </p>
     <p>
         <strong>Email:</strong> lojinha@lojinha.com
@@ -106,5 +118,25 @@ Nosso compromisso é continuar crescendo e aprimorando nossos serviços, acompan
     <p>Schmidt Auto Peças — Loja virtual</p>
     <p>Todos os direitos reservados © 2026</p>
 </footer>
+    <script>
+    const hamburger = document.getElementById("hamburger");
+const menu = document.getElementById("menu");
+
+hamburger.addEventListener("click", () => {
+
+    menu.classList.toggle("active");
+
+    const aberto = menu.classList.contains("active");
+
+    hamburger.textContent = aberto ? "✕" : "☰";
+
+    hamburger.setAttribute("aria-expanded", aberto);
+
+    hamburger.setAttribute(
+        "aria-label",
+        aberto ? "Fechar menu" : "Abrir menu"
+    );
+});
+</script>
 </body>
 </html>

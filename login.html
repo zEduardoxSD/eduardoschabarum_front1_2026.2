@@ -7,16 +7,22 @@
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <header class="header">
-        <img src="./imagens/autoparts.jpeg" alt="logo" class="logo">
-        <a href="index.html" class="home">Home</a>
-        <nav class="menu" id="menu-dinamico">
-            <a href="cadastro.html">Cadastro</a>
-            <a href="login.html">Login</a>
-            <a href="perfil.html">Perfil</a>
-            <a href="relatorios.html">Relatórios</a>
-        </nav>
-    </header>
+<header class="header">
+    <img src="./imagens/autoparts.jpeg" alt="Logo AutoParts" class="logo">
+    <a href="index.html" class="home">Home</a>
+    <button class="hamburger" id="hamburger"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="menu">
+        ☰
+    </button>
+    <nav class="menu" id="menu">
+        <a href="cadastro.html">Cadastro</a>
+        <a href="login.html">Login</a>
+        <a href="perfil.html">Perfil</a>
+        <a href="relatorios.html">Relatórios</a>
+    </nav>
+</header>
     <main>
         <h1>Login</h1>
         <form id="form-login" action="#" method="POST" novalidate>
