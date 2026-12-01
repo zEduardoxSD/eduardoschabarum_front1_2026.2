@@ -20,7 +20,9 @@ O projeto foi desenvolvido utilizando HTML , CSS e JavaScript, com foco na estru
 - CSS3
 - JavaScript
 
-## 4. Estrutura de pastas
+## 4. credenciais do administrador (admin@schmidt.com / admin123)
+
+## 5. Estrutura de pastas
 
 ```text
 eduardoschabarum_front1_2026.2/
@@ -59,5 +61,6 @@ eduardoschabarum_front1_2026.2/
 │   └── vela.png
 ├── README.md
 └── testes.md
-## 5. credenciais do administrador (admin@schmidt.com / admin123)
+
+
 
